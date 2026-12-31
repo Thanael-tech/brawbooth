@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>BRAWbooth — Exposure 7.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Forum&family=Lora:wght@400;500;600;700&family=Sacramento&family=UnifrakturMaguntia&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <style id="dynamic-page-size">
+    @page { size: 100mm 150mm; margin: 0; }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR TETAP -->
+  <header class="navbar" id="navbar">
+    <button id="nav-brand" class="nav-brand" type="button">
+      <strong>BRAW</strong>booth
+    </button>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-label="Buka menu navigasi"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-links" class="nav-links">
+      <button class="nav-btn" data-target="frame" type="button">Frame</button>
+      <button class="nav-btn" data-target="about" type="button">About</button>
+      <button class="nav-btn" data-target="cara" type="button">Cara Kerja</button>
+      <button class="nav-btn" data-target="aula" type="button">Aula</button>
+      <button class="nav-btn" data-target="dev" type="button">Pengembang</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== BERANDA (SCROLL: HERO -> ABOUT -> CARA KERJA) ==================== -->
+    <div id="view-home" class="view paper-bg active">
+      <section id="sec-hero" class="hero-section">
+        <div class="hero-inner">
+          <div class="hero-left reveal">
+            <img src="assets/maskot-hero.png" alt="Maskot BRAWbooth" class="hero-mascot" />
+          </div>
+
+          <div class="hero-center reveal">
+            <p class="hero-tagline">
+              YUK! Abadikan momen berhargamu dalam ajang Exposure 7.0 ini bersama BRAWbooth.
+            </p>
+            <button id="btn-hero-start" class="hero-start-btn" type="button" aria-label="Mulai photobooth">
+              <img src="assets/tombol-mulai.png" alt="Mulai" />
+            </button>
+            <p class="hero-sub">PHOTO STRIP INSTAN.</p>
+          </div>
+
+          <div class="hero-right reveal">
+            <img src="assets/hero-dekor-kanan.png" alt="Kamera dan film strip" class="hero-film" />
+          </div>
+        </div>
+        <img src="assets/dekor-x.png" alt="" class="dekor-x dekor-x-tl" />
+        <img src="assets/dekor-x.png" alt="" class="dekor-x dekor-x-tr" />
+      </section>
+
+      <section id="sec-about" class="about-section">
+        <div class="about-inner">
+          <h2 class="section-heading reveal">About BRAWbooth</h2>
+
+          <div class="about-intro reveal">
+            <img src="assets/maskot-about.png" alt="Maskot" class="about-mascot" />
+            <h3 class="about-hi">HAI, SOBAT EXPO!</h3>
+          </div>
+
+          <blockquote class="about-quote reveal">
+            “Selamat datang di BRAWbooth, tempat di mana senyuman, gaya unik, dan momen seru bertemu dalam satu frame. Siap mengabadikan momen terbaikmu? Yuk, kenalan lebih dekat dengan kami!”
+          </blockquote>
+
+          <div class="about-cols">
+            <article class="about-col reveal">
+              <h4>1. What is BRAWbooth?</h4>
+              <p>BRAWbooth adalah photobooth digital yang memungkinkan kamu mengabadikan momen seru melalui foto dengan berbagai pilihan frame menarik dan unik.</p>
+            </article>
+            <article class="about-col reveal">
+              <h4>2. Your Moment, Your Style!</h4>
+              <p>Bebas berekspresi dengan berbagai gaya dan pose. Pilih frame favoritmu, tunjukkan senyum terbaikmu, dan buat hasil foto yang mencerminkan dirimu!</p>
+            </article>
+            <article class="about-col reveal">
+              <h4>3. Easy, Fun, and Interactive!</h4>
+              <p>Nggak perlu ribet! Semua proses dilakukan langsung melalui website, mulai dari memilih frame, mengambil foto, melihat hasil, hingga mencetak kenanganmu.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-cara" class="cara-section">
+        <div class="cara-inner">
+          <div class="cara-title-wrap reveal">
+            <h2 class="section-heading">Cara Kerja BRAWbooth</h2>
+            <img src="assets/maskot-cara.png" alt="Maskot" class="cara-mascot" />
+          </div>
+
+          <div class="cara-grid">
+            <article class="cara-card card-1 reveal">
+              <div class="cara-card-head">
+                <img src="assets/ikon-step1.png" alt="" class="cara-icon" />
+                <h4>01. Choose Your Frame</h4>
+              </div>
+              <p>Pengunjung memilih desain frame yang tersedia sebelum mengambil foto.</p>
+            </article>
+
+            <article class="cara-card card-2 reveal">
+              <div class="cara-card-head">
+                <img src="assets/ikon-step2.png" alt="" class="cara-icon" />
+                <h4>02. Get Ready &amp; Strike a Pose!</h4>
+              </div>
+              <p>Pengunjung mengaktifkan kamera, melihat preview, lalu bersiap mengambil foto. Ambil pose terbaikmu.</p>
+            </article>
+
+            <article class="cara-card card-3 reveal">
+              <div class="cara-card-head">
+                <img src="assets/ikon-step3.png" alt="" class="cara-icon" />
+                <h4>03. Pick Your Best Shots</h4>
+              </div>
+              <p>Setelah sesi foto selesai, pengunjung melihat hasil foto dan memilih hasil yang paling disukai. Bisa diberikan opsi retake jika kurang puas.</p>
+            </article>
+
+            <article class="cara-card card-4 reveal">
+              <div class="cara-card-head">
+                <img src="assets/ikon-step4.png" alt="" class="cara-icon" />
+                <h4>04. Print Your Memories!</h4>
+              </div>
+              <p>Foto yang sudah dipilih akan digabungkan dengan frame. Pengunjung dapat mengunduh hasil digital atau mencetaknya dengan printer yang tersedia.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== HALAMAN TERPISAH: AULA ==================== -->
+    <section id="view-aula" class="view paper-bg separate-page">
+      <h2 class="section-heading">Aula Momen AnvaBRAW</h2>
+      <div class="aula-wrap">
+        <img src="assets/aula-kolase.png" alt="Kolase momen AnvaBRAW" class="aula-collage" />
+      </div>
+    </section>
+
+    <!-- ==================== HALAMAN TERPISAH: PENGEMBANG ==================== -->
+    <section id="view-dev" class="view paper-bg separate-page">
+      <h2 class="section-heading">Pengembang BRAWbooth</h2>
+      <div class="dev-wrap">
+        <div class="dev-photo-col">
+          <img src="assets/foto-fathan.png" alt="Fathan Al Haqqani" class="dev-photo" />
+        </div>
+        <div class="dev-info-col">
+          <div class="dev-mascot-row">
+            <img src="assets/maskot-dev.png" alt="Maskot" class="dev-mascot" />
+            <p class="dev-callout">Let's get to know<br />each other!</p>
+          </div>
+          <div class="dev-card">
+            <h3 class="dev-name">Fathan Al Haqqani</h3>
+            <p class="dev-bio">
+              Hai, kenalin aku pengembang dari BRAWbooth ini. Aku juga sama kayak kalian, sama sama santri dari SMA Science Plus Baitul Qur,an angkatan Anvasera, dan sekarang kuliah di Universitas Brawijaya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CHOOSE YOUR FRAME ==================== -->
+    <section id="view-frame" class="view booth-bg">
+      <div class="booth-header-box">CHOOSE YOUR FRAME</div>
+      <p class="booth-script">Pilih gaya favoritmu!</p>
+
+      <div class="frame-categories">
+        <!-- Kategori UB & Expo (3 frame) -->
+        <div class="frame-cat">
+          <h3 class="cat-title">UB &amp; Expo</h3>
+          <div class="carousel-row">
+            <button id="ub-prev" class="arrow-btn" type="button" aria-label="Frame UB sebelumnya">&#10094;</button>
+            <button id="ub-select" class="frame-strip-btn" type="button" title="Klik untuk memilih frame ini">
+              <img src="assets/selotip-strip.png" alt="" class="strip-tape" />
+              <div class="strip-holder" id="ub-preview-holder">
+                <img id="ub-preview-img" src="" alt="Preview Frame UB & Expo" />
+              </div>
+              <span id="ub-label" class="frame-caption"></span>
+            </button>
+            <button id="ub-next" class="arrow-btn" type="button" aria-label="Frame UB berikutnya">&#10095;</button>
+          </div>
+        </div>
+
+        <!-- Kategori Other (6 frame) -->
+        <div class="frame-cat">
+          <h3 class="cat-title">Other</h3>
+          <div class="carousel-row">
+            <button id="other-prev" class="arrow-btn" type="button" aria-label="Frame Other sebelumnya">&#10094;</button>
+            <button id="other-select" class="frame-strip-btn" type="button" title="Klik untuk memilih frame ini">
+              <img src="assets/selotip-strip.png" alt="" class="strip-tape" />
+              <div class="strip-holder" id="other-preview-holder">
+                <img id="other-preview-img" src="" alt="Preview Frame Other" />
+              </div>
+              <span id="other-label" class="frame-caption"></span>
+            </button>
+            <button id="other-next" class="arrow-btn" type="button" aria-label="Frame Other berikutnya">&#10095;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAKE YOUR PHOTO ==================== -->
+    <section id="view-camera" class="view booth-bg">
+      <div class="booth-header-box">TAKE YOUR PHOTO</div>
+
+      <div class="camera-layout">
+        <div class="camera-main">
+          <p class="camera-script">Berikan gaya terbaikmu!</p>
+          <div class="camera-box">
+            <video id="camera-video" autoplay playsinline muted></video>
+            <div id="countdown-overlay" class="countdown-overlay hidden">3</div>
+            <div id="flash-overlay" class="flash-overlay"></div>
+            <div id="camera-error" class="camera-error hidden"></div>
+          </div>
+          <div class="camera-actions">
+            <button id="btn-mulai" class="retro-btn" type="button">mulai</button>
+            <button id="btn-ulangi" class="retro-btn" type="button">ulangi</button>
+          </div>
+        </div>
+
+        <aside class="camera-preview-col">
+          <h3 class="cat-title">PREVIEW</h3>
+          <div class="live-strip-wrap">
+            <img src="assets/selotip-strip.png" alt="" class="strip-tape" />
+            <canvas id="live-preview-canvas" width="600" height="1800"></canvas>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== PHOTO RESULTS ==================== -->
+    <section id="view-results" class="view booth-bg">
+      <div class="booth-header-box">PHOTO RESULTS</div>
+
+      <div class="result-stage">
+        <div class="result-strip-wrap">
+          <img src="assets/selotip-strip.png" alt="" class="strip-tape" />
+          <canvas id="result-canvas" width="600" height="1800"></canvas>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button id="btn-download-png" class="retro-btn" type="button">download png</button>
+        <button id="btn-foto-lagi" class="retro-btn" type="button">foto lagi</button>
+        <button id="btn-print-preview" class="retro-btn" type="button">print preview</button>
+      </div>
+    </section>
+
+    <!-- ==================== PRINT PREVIEW ==================== -->
+    <section id="view-print" class="view booth-bg">
+      <div class="booth-header-box">PRINT PREVIEW</div>
+
+      <div class="print-layout">
+        <aside class="print-panel">
+          <h3>Pengaturan Cetak</h3>
+
+          <div class="strip-controls-row">
+            <div class="strip-control-card">
+              <p class="card-label">Strip kiri</p>
+              <p id="status-left" class="status-empty">kosong</p>
+              <button id="btn-place-left" class="mini-btn" type="button">Letak hasil</button>
+              <button id="btn-del-left" class="mini-btn" type="button">Hapus</button>
+            </div>
+
+            <div class="strip-control-card">
+              <p class="card-label">Strip kanan</p>
+              <p id="status-right" class="status-empty">kosong</p>
+              <button id="btn-place-right" class="mini-btn" type="button">Letak hasil</button>
+              <button id="btn-del-right" class="mini-btn" type="button">Hapus</button>
+            </div>
+          </div>
+
+          <button id="btn-swap" class="retro-btn swap-btn" type="button">
+            &#8646; Tukar kiri &amp; kanan
+          </button>
+
+          <label class="field-label" for="paper-size">Ukuran kertas</label>
+          <select id="paper-size" class="paper-select">
+            <option value="4R" selected>4R (10 &times; 15 cm / 4&times;6 in)</option>
+            <option value="A4">A4 (21 &times; 29,7 cm)</option>
+          </select>
+
+          <label class="field-label" for="cut-gap">
+            Jarak potong tengah (mm): <span id="cut-gap-val">4</span> mm
+          </label>
+          <div class="range-box">
+            <input id="cut-gap" type="range" min="0" max="12" step="1" value="4" />
+          </div>
+
+          <label class="field-label" for="outer-margin">
+            Margin luar (mm): <span id="outer-margin-val">3</span> mm
+          </label>
+          <div class="range-box">
+            <input id="outer-margin" type="range" min="0" max="10" step="1" value="3" />
+          </div>
+
+          <div class="print-final-btns">
+            <button id="btn-do-print" class="mini-btn" type="button">Print</button>
+            <button id="btn-download-sheet" class="mini-btn" type="button">Download Sheet</button>
+          </div>
+        </aside>
+
+        <div class="sheet-stage">
+          <div id="sheet-preview" class="sheet-preview paper-4r">
+            <div class="sheet-cut-line"></div>
+
+            <div id="preview-left" class="sheet-slot empty">
+              <div class="slot-empty-text">Slot masih kosong</div>
+              <button class="retro-btn slot-take-btn" type="button">Ambil Foto</button>
+              <img class="slot-img hidden" alt="Hasil Strip Kiri" />
+            </div>
+
+            <div id="preview-right" class="sheet-slot empty">
+              <div class="slot-empty-text">Slot masih kosong</div>
+              <button class="retro-btn slot-take-btn" type="button">Ambil Foto</button>
+              <img class="slot-img hidden" alt="Hasil Strip Kanan" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <img id="print-only-sheet" alt="Lembar cetak" />
+
+  <script src="script.js"></script>
+</body>
+</html>
