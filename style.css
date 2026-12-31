@@ -81,14 +81,26 @@ img {
 }
 
 .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   background: none;
   border: none;
+  padding: 0;
   font-family: "Courier Prime", monospace;
   font-size: 1.35rem;
   letter-spacing: 0.04em;
   color: #111;
   cursor: pointer;
   white-space: nowrap;
+}
+
+.nav-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
 }
 
 .nav-toggle {
@@ -432,15 +444,59 @@ img {
 }
 
 .aula-wrap {
-  max-width: 1040px;
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 960px;
   margin: 0 auto;
 }
 
 .aula-collage {
   width: 100%;
-  max-width: 960px;
+  height: auto;
   display: block;
-  margin: 0 auto;
+}
+
+.aula-mascot {
+  position: absolute;
+  top: 0.7%;
+  left: 46.1%;
+  width: 14.8%;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.aula-note {
+  position: absolute;
+  font-family: "Courier Prime", monospace;
+  font-size: clamp(7px, 1.8vw, 17.5px);
+  font-size: clamp(6.5px, 1.8cqw, 17.5px);
+  line-height: 1.18;
+  color: #111;
+  white-space: nowrap;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.aula-note-center {
+  top: 34.5%;
+  left: 46.6%;
+  text-align: left;
+}
+
+.aula-note-left {
+  top: 78.8%;
+  left: 0.5%;
+  text-align: left;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.aula-note-right {
+  top: 23.3%;
+  left: 94%;
+  text-align: center;
+  transform: translate(-50%, -50%) rotate(-90deg);
 }
 
 .dev-wrap {
@@ -1074,6 +1130,11 @@ img {
 
   .nav-brand {
     font-size: 1.2rem;
+    gap: 8px;
+  }
+
+  .nav-logo {
+    height: 30px;
   }
 
   .nav-toggle {
